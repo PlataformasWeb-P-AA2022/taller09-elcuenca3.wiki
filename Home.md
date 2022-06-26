@@ -24,7 +24,7 @@ _Estadistica : Índice TIOBE – febrero 2022_
 > |**11** |GO  |1.23%|
 > |**12** |Swift  |1.18%|
 
-Como vimos tenemos una gran variedad de lenguajes pero en esta ocasión hablaremos de los Frameworks que usan estos lenguajes para su desarrollo.
+Como vimos tenemos una gran variedad de lenguajes pero en esta ocasión hablaremos de los Frameworks que usan estos lenguajes para su desarrollo web enfocándonos en JavaScirpt , Python y C++.
 
 
 
