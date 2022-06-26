@@ -56,3 +56,40 @@ Adventicia: si no te permite instalar usando "python3" o no reconoce esta línea
 ## Documentación 
 
 Esta es la documentación oficial que siempre será de ayuda para entender mas de este Framework [https://docs.djangoproject.com/en/4.0/](Documentacion)
+
+## Flask
+
+![flask](https://asset.jarombek.com/logos/flask.png)
+
+Flask es un microframework que se creó originalmente como una broma del April Fools Day (como el día de los inocentes en EEUU) que derivó en un framework en solo un único archivo. 
+Su principal intención es ser simple y pequeño; todo el framework consiste en un grupo de módulos.
+
+_Estas son algunas de sus ventajas y desventajas_
+
+
+|**Ventajas**|**Desventajas**|
+|--------|-----------|
+|Se adapta a cada proyecto instalando extensiones específicas para el mismo.|El sistema de autenticación de usuarios de Flask es muy básico, algo que se echa de menos en este entorno de desarrollo Python.|
+|Incluye servidor web propio para pruebas.|Flask no contiene librerías integradas, por lo que es necesario descargarlas para poder utilizar distintas funciones. Se trata de un entorno que genera dificultades a la hora de realizar migraciones o pruebas unitarias. También es una desventaja tener que recurrir a un mapeo de objetos relacionales (ORM) externo para conectar con bases de datos. |
+| El diseño minimalista de su estructura le permite ser rápido y con un gran desempeño.| |
+|Cuenta con documentación extensa para el desarrollo de aplicaciones. | |
+
+### ORM
+
+Flask no proporciona grandes funcionalidades, pero hay extensiones Flask disponibles para agregar ORM, validación de formularios, manejo de carga, etc.
+
+## Instalación
+
+1.Para instalar [Flask](http://www.manualweb.net/flask/) vamos a utilizar pip. Así que simplemente deberemos de escribir en nuestra línea de comandos lo siguiente:
+ 
+`pip install Flask`
+
+Puede ser que para la instalación necesites ser administrador. En ese caso ejecuta:
+
+`sudo pip install Flask`
+2. Esta seria toda la instalación pero si deseamos trabajar con diferentes versiones de etas usaríamos los virtualenv.
+
+## Documentacion
+
+Esta es la documentación oficial que siempre será de ayuda para entender mas de este Framework [https://flask.palletsprojects.com/en/2.1.x/](Flask)
+
