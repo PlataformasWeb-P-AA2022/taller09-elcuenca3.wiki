@@ -33,7 +33,8 @@ Django utiliza un ORM (Object Relational Mapper) para asignar sus objetos a tabl
 ## Intalacion
 
 1. Antes de instalar Django, instalaremos una herramienta extremadamente útil que ayudará a mantener tu entorno de desarrollo ordenado en tu computadora. Es posible saltarse este paso, pero es altamente recomendable.
-2.Ahora que tienes tu virtualenv iniciado, puedes instalar Django.
+
+2. Ahora que tienes tu virtualenv iniciado, puedes instalar Django.
 
 Antes de hacer eso, debemos asegurarnos que tenemos la última versión de pip, el software que utilizamos para instalar Django:
 
