@@ -29,5 +29,5 @@ Para la instalación en Windows se usa usa un .exe [https://descargar.freedownlo
 
 ## Documentación 
 
-Esta es la documentación de la pagina oficial de Qt [https://doc.qt.io/](Qt)
+Esta es la documentación de la pagina oficial de Qt [Qt](https://doc.qt.io/)
 
