@@ -80,7 +80,7 @@ Flask no proporciona grandes funcionalidades, pero hay extensiones Flask disponi
 
 ## Instalación
 
-1.Para instalar [Flask](http://www.manualweb.net/flask/) vamos a utilizar pip. Así que simplemente deberemos de escribir en nuestra línea de comandos lo siguiente:
+1. Para instalar [Flask](http://www.manualweb.net/flask/) vamos a utilizar pip. Así que simplemente deberemos de escribir en nuestra línea de comandos lo siguiente:
  
 `pip install Flask`
 
@@ -88,7 +88,7 @@ Puede ser que para la instalación necesites ser administrador. En ese caso ejec
 
 `sudo pip install Flask`
 
-2.Esta seria toda la instalación pero si deseamos trabajar con diferentes versiones de etas usaríamos los virtualenv.
+2. Esta seria toda la instalación pero si deseamos trabajar con diferentes versiones de etas usaríamos los virtualenv.
 
 ## Documentacion
 
