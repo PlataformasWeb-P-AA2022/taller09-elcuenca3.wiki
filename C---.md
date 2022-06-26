@@ -1,0 +1,12 @@
+# C
+
+Hoy en día se utilizan muchas librerías y frameworks en C ++, por lo que es un poco difícil decir cuáles son los mejores o más importantes.
+
+![c++](https://lenguajesdeprogramacion.net/wp-content/uploads/2018/08/c-plus-plus-lenguaje-de-programacion-logo.png)
+
+## Qt
+
+Qt es un framework de desarrollo de aplicaciones multiplataforma. Algunas de las aplicaciones más conocidas desarrolladas con Qt son KDE, Opera, Spotify, Teamviewer y Skype.
+
+![QT](https://programacion.net/files/new/20100610050647_qtcreator_logo_256.png)
+
