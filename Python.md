@@ -56,7 +56,7 @@ Adventicia: si no te permite instalar usando "python3" o no reconoce esta línea
 
 ## Documentación 
 
-Esta es la documentación oficial que siempre será de ayuda para entender mas de este Framework [https://docs.djangoproject.com/en/4.0/](Documentacion)
+Esta es la documentación oficial que siempre será de ayuda para entender mas de este Framework [Documentacion](https://docs.djangoproject.com/en/4.0/)
 
 ## Flask
 
@@ -93,5 +93,5 @@ Puede ser que para la instalación necesites ser administrador. En ese caso ejec
 
 ## Documentacion
 
-Esta es la documentación oficial que siempre será de ayuda para entender mas de este Framework [https://flask.palletsprojects.com/en/2.1.x/](Flask)
+Esta es la documentación oficial que siempre será de ayuda para entender mas de este Framework [Flask documentacion](https://flask.palletsprojects.com/en/2.1.x/)
 
