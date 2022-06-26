@@ -87,7 +87,8 @@ Flask no proporciona grandes funcionalidades, pero hay extensiones Flask disponi
 Puede ser que para la instalación necesites ser administrador. En ese caso ejecuta:
 
 `sudo pip install Flask`
-2. Esta seria toda la instalación pero si deseamos trabajar con diferentes versiones de etas usaríamos los virtualenv.
+
+2.Esta seria toda la instalación pero si deseamos trabajar con diferentes versiones de etas usaríamos los virtualenv.
 
 ## Documentacion
 
